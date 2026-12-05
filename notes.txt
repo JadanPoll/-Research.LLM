@@ -8,3 +8,6 @@ or possibly Operstion , this is where I have stuff like setting up local LLMs, p
 
 Implemented: Research.md; Labs/README.md; Applications/README.md; Operation/README.md.
 Jane Street moved to https://github.com/JadanPoll/-Frontier.Quant/blob/main/Research.md (commit 8f0ddfcf8bcee818ad7e8015e42402a09d07fb14).
+
+OneClickPrompts, open source on GitHub
+prompt libraries on GitHub, also has quick icon emojis press to use stuff, would be useful for my tampermonkeys stuff
