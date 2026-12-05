@@ -1,6 +1,16 @@
 # Understanding and engineering language models — research landscape
 
-Initial survey, 2026-12-04. Existing notes contain a Jane Street GitHub link without further scope. Provisional direction: model mechanisms, inference systems and empirical evaluations; preserve the unexplained reference rather than inventing its meaning.
+Research notebook for discovering, understanding, running, training and composing language models. FKEN.Ecosystem owns general knowledge and resource catalogs; this repository owns focused investigations, operational instructions and experimental artifacts.
+
+| Section | Question it serves |
+|---|---|
+| [Labs](Labs/README.md) | Who is discovering new capabilities, and what can we learn or reproduce from their work? |
+| [Applications](Applications/README.md) | What can people actually do with LLMs that was previously difficult or impossible? |
+| [Operation](Operation/README.md) | How do I run, train, instrument, modify and evaluate these systems myself? |
+
+These are complementary entry points, not mutually exclusive topic classifications. A lab release can lead to an application and an operational reproduction. Link rather than copy.
+
+FKEN foundations: [Language Model Systems](https://github.com/JadanPoll/FKEN.Ecosystem/blob/main/Domains/AI.Language_Model_Systems.json), [Inference Systems](https://github.com/JadanPoll/FKEN.Ecosystem/blob/main/Domains/AI.Inference_Systems.json), [Mechanistic Interpretability](https://github.com/JadanPoll/FKEN.Ecosystem/blob/main/Domains/AI.Mechanistic_Interpretability.json).
 
 ## 1. Research, working implementations and knowledge ecosystems
 
@@ -13,7 +23,6 @@ Initial survey, 2026-12-04. Existing notes contain a Jane Street GitHub link wit
 | [vLLM](https://github.com/vllm-project/vllm) | Serving, batching and memory management. |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | Local inference and quantization. |
 | [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | Reproducible evaluation. |
-| [Jane Street GitHub](https://github.com/janestreet) | Existing repository note; intended connection unresolved. |
 
 These are research entry points, not claims that every implementation has been inspected or reproduced. Pin versions and read primary sources before relying on specific results.
 
