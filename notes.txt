@@ -1,1 +1,9 @@
-https://github.com/janestreet
+https://github.com/janestreet - sorry this is meant to be migrated into the Quant repo, this particular line
+
+a few folders - 
+Labs
+Cool stuff people are doing and cool applications like what Andrej karparthy (possibly a subsection to somehow keep track of news on X)
+
+yeah maybe those two main folders to start
+
+or possibly Operstion , this is where I have stuff like setting up local LLMs, point to GitHub’s like nano gpt where people actually train LLMs etc 
