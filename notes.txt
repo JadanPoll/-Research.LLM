@@ -11,3 +11,5 @@ Jane Street moved to https://github.com/JadanPoll/-Frontier.Quant/blob/main/Rese
 
 OneClickPrompts, open source on GitHub
 prompt libraries on GitHub, also has quick icon emojis press to use stuff, would be useful for my tampermonkeys stuff
+
+Higgsfield AI
